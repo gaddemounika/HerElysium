@@ -1,0 +1,7 @@
+{
+  "name": "HER Élysium Travels",
+  "description": "An exclusive, verified travel platform for affluent women, offering modular trip planning, selective social matching, and white-glove concierge support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
